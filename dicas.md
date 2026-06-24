@@ -1,4 +1,4 @@
-# Dicas Rapidas
+# Dicas Rápidas
 
 ## Comandos Essenciais
 
