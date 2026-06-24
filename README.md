@@ -2,9 +2,9 @@
 
 Um repositório de exemplo para praticar o fluxo de Pull Requests no GitHub.
 
-## O que e isso?
+## O que é isso?
 
-Este projeto e uma coleção de dicas rapidas sobre Git e GitHub para iniciantes.
+Este projeto é uma coleção de dicas rápidas sobre Git e GitHub para iniciantes.
 
 ## Dicas de Git
 
@@ -21,6 +21,6 @@ Este projeto e uma coleção de dicas rapidas sobre Git e GitHub para iniciantes
 3. Faça suas mudanças e commit
 4. Abra um Pull Request
 
-## Licensa
+## Licença
 
 MIT
